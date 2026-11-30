@@ -18,6 +18,14 @@
     ]
   },
   "plugins": [
+    [
+      "expo-splash-screen",
+      {
+        "backgroundColor": "#020722",
+        "image": "./assets/splash-icon.png",
+        "imageWidth": 220
+      }
+    ],
     "expo-status-bar",
     "expo-audio",
     "expo-sharing"
