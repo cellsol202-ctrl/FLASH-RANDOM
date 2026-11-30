@@ -7,8 +7,8 @@
   "android": {
     "package": "com.flashrandom.app",
     "adaptiveIcon": {
-      "foregroundImage": "./assets/adaptive-icon.png",
-      "backgroundColor": "#020722"
+      "foregroundImage": "./assets/adaptive-foreground.png",
+      "backgroundImage": "./assets/adaptive-background.png"
     },
     "permissions": [
       "android.permission.RECORD_AUDIO",
